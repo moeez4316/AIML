@@ -1,0 +1,11 @@
+# Ignore everything
+*
+*/
+
+# Except code.py and gitignore
+!.gitignore
+!code.py
+
+# Specifically ignore these
+*.docx
+*.zip
